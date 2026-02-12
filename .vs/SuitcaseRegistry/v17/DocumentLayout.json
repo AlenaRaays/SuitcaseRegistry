@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|c:\\users\\10230939\\source\\repos\\suitcaseregistry\\suitcaseregistry\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|solutionrelative:suitcaseregistry\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|c:\\users\\10230939\\source\\repos\\suitcaseregistry\\suitcaseregistry\\appdata\\appfarme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|solutionrelative:suitcaseregistry\\appdata\\appfarme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\suitcaseregistry\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|solutionrelative:suitcaseregistry\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\suitcaseregistry\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|solutionrelative:suitcaseregistry\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\suitcaseregistry\\appdata\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422C9111-B1B5-4477-ABD5-06B039B6A042}|SuitcaseRegistry\\SuitcaseRegistry.csproj|solutionrelative:suitcaseregistry\\appdata\\appconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 384,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppFarme.cs",
+              "DocumentMoniker": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\AppData\\AppFarme.cs",
+              "RelativeDocumentMoniker": "SuitcaseRegistry\\AppData\\AppFarme.cs",
+              "ToolTip": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\AppData\\AppFarme.cs",
+              "RelativeToolTip": "SuitcaseRegistry\\AppData\\AppFarme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T13:17:42.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "SuitcaseRegistry\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "SuitcaseRegistry\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T13:12:58.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SuitcaseRegistry\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\MainWindow.xaml",
+              "RelativeToolTip": "SuitcaseRegistry\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T12:03:28.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SuitcaseRegistry\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SuitcaseRegistry\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwC8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:03:28.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppConnect.cs",
+              "DocumentMoniker": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\AppData\\AppConnect.cs",
+              "RelativeDocumentMoniker": "SuitcaseRegistry\\AppData\\AppConnect.cs",
+              "ToolTip": "C:\\Users\\10230939\\source\\repos\\SuitcaseRegistry\\SuitcaseRegistry\\AppData\\AppConnect.cs",
+              "RelativeToolTip": "SuitcaseRegistry\\AppData\\AppConnect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:36:52.8Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
