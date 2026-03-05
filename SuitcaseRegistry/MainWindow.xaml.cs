@@ -25,33 +25,9 @@ namespace SuitcaseRegistry
         public MainWindow()
         {
             InitializeComponent();
-            AppConnect.baggage_entities = new AppData.baggage_portal_systemEntities();
-        }
-
-        private void Button_Click(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                var userobj = AppConnect.baggage_entities.users.FirstOrDefault(x =>
-                    x.full_name.ToLower().Trim() == login.Text.ToLower().Trim() &&
-                    x.ticket_number.ToLower().Trim() == password.Password.ToLower().Trim()
-                );
-                if (userobj == null)
-                {
-                    MessageBox.Show("Такого пользователя не существует", "Ошибка авторизации", MessageBoxButton.OK, MessageBoxImage.Error);
-                }
-                else
-                {
-                    MessageBox.Show($"Добро пожаловать, пользователь {userobj.full_name}", "Авторизация прошла успешно", MessageBoxButton.OK, MessageBoxImage.Information);
-
-                    Page mainPage = new Page();
-                    AppFarme.MainFrame.Navigate(mainPage);                    
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message);
-            }
+            AppData.AppConnect.baggage_entities = new AppData.baggage_portal_systemEntities();
+            AppData.AppFarme.MainFrame = FrameWin;
+            FrameWin.Navigate(new Pages.Authopage());
         }
     }
 }

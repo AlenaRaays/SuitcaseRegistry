@@ -22,3 +22,7 @@ C:\Users\10230939\source\repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Suitc
 C:\Users\10230939\source\repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Suitcase.82710126.Up2Date
 C:\Users\10230939\source\repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\MainPage.g.cs
 C:\Users\10230939\source\repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\MainPage.baml
+C:\Users\10230939\Source\Repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\Authopage.g.cs
+C:\Users\10230939\Source\Repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\Authopage.baml
+C:\Users\10230939\Source\Repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\RegPage.g.cs
+C:\Users\10230939\Source\Repos\SuitcaseRegistry\SuitcaseRegistry\obj\Debug\Pages\RegPage.baml

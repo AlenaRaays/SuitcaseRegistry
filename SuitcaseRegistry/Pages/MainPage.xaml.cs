@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SuitcaseRegistry.AppData;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -23,6 +24,12 @@ namespace SuitcaseRegistry.Pages
         public MainPage()
         {
             InitializeComponent();
+            SuitcaseList.ItemsSource = AppConnect.baggage_entities.suitcase.Where(x => x.owner_id == Authopage.UserID).ToList();
+        }
+
+        private void Track_Click(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }

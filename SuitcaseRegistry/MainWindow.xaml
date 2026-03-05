@@ -6,17 +6,8 @@
         xmlns:local="clr-namespace:SuitcaseRegistry"
         mc:Ignorable="d"
         Title="MainWindow" Height="500" Width="800"
-        OpacityMask="White">
-    <Window.Background>
-        <ImageBrush ImageSource="/фон.jpg" Stretch="UniformToFill" Opacity="0.5"/>
-    </Window.Background>
+        OpacityMask="Black">
     <Grid>
-        <TextBlock VerticalAlignment="Center" Height="15" Width="100" Margin="0 0 90 200" FontSize="10" Background="Transparent" Text="login" Foreground="White"/>
-        <TextBox VerticalAlignment="Center" Height="30" Width="200" Margin="0 0 0 150" FontSize="18" Background="#FF886043" BorderBrush="Black" Name="login" TextAlignment="Center"/>
-        <TextBlock VerticalAlignment="Center" Height="15" Width="100" Margin="0 0 90 100" FontSize="10" Background="Transparent" Text="password" Foreground="White"/>
-        <PasswordBox VerticalAlignment="Center" Height="30" Width="200" Margin="0 0 0 50" FontSize="18" Background="#FF886043" BorderBrush="Black" Name="password" PasswordChar="■"/>
-        <Button VerticalAlignment="Center" Width="200" Height="30" Margin="0 150 0 0" FontSize="10" Background="#FF886043" BorderBrush="Black" Content="ВОЙТИ" FontWeight="Heavy" FontFamily="Candara" Click="Button_Click"/>
-        <Button VerticalAlignment="Center" Width="200" Height="30" Margin="0 250 0 0" FontSize="10" Background="#FF886043" BorderBrush="Black" Content="зарегестрировать новый чемодан" FontWeight="Heavy" FontFamily="Candara"/>
-
+        <Frame Content="Frame" Name="FrameWin"/>
     </Grid>
 </Window>
